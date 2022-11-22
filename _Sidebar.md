@@ -1,4 +1,4 @@
-* [Getting started](https://github.com/PhenomDevel/BlizzHUDTweaks/wiki)
-* [Features](/Features)
+* [Getting started](/PhenomDevel/BlizzHUDTweaks/wiki)
+* [Features](/PhenomDevel/BlizzHUDTweaks/wiki/Features)
   * Action bar fading
   * Misc
